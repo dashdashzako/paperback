@@ -10,6 +10,8 @@ Demo is available [here](https://dashdashzako.github.io/paperback-demo/).
 
 ## Installation
 
+Requires Hugo 0.158.0 or later.
+
 Please refer to the [Hugo documentation](http://gohugo.io/themes/installing/).
 
 ## Configuration
@@ -17,7 +19,8 @@ Please refer to the [Hugo documentation](http://gohugo.io/themes/installing/).
 A few parameters can be adjusted in the site config:
 
 ```toml
-# googleAnalytics = "UA-123-45"
+# [services.googleAnalytics]
+#   id = "G-XXXXXXXXXX"
 
 [params]
 

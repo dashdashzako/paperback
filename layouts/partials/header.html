@@ -1,7 +1,7 @@
 <header>
   <h1>{{ .Title }}</h1>
 
-  {{ if ne .IsNode true }}
+  {{ if .IsPage }}
   <time datetime="{{ .Date }}">{{ dateFormat "2006/01/02" .Date }}</time>
   {{ end }}
 
